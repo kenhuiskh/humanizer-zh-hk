@@ -19,7 +19,7 @@ An agent skill that rewrites Chinese into natural Hong Kong written Chinese (zh-
 ### 用 `skills` 安裝（需要 Node.js）
 
 ```bash
-npx skills add kenhuiskh/humanizer-yue-hant-hk -g
+npx skills add kenhuiskh/humanizer-zh-hk -g
 ```
 
 按提示選擇工具，或用 `-a` 指定，例如 `-a claude-code`、`-a codex`、`-a antigravity-cli`、`-a opencode`。不加 `-g`，就只安裝到目前的項目。
@@ -42,10 +42,10 @@ npx skills add kenhuiskh/humanizer-yue-hant-hk -g
 ```bash
 SKILLS_DIR=~/.claude/skills
 mkdir -p "$SKILLS_DIR"
-git clone https://github.com/kenhuiskh/humanizer-yue-hant-hk.git "$SKILLS_DIR/hk-written-chinese"
+git clone https://github.com/kenhuiskh/humanizer-zh-hk.git "$SKILLS_DIR/humanizer-zh-hk"
 ```
 
-安裝後，開啟新的對話即可使用。日後更新，執行 `git -C "$SKILLS_DIR/hk-written-chinese" pull`。
+安裝後，開啟新的對話即可使用。日後更新，執行 `git -C "$SKILLS_DIR/humanizer-zh-hk" pull`。
 
 其他支援 [Agent Skills](https://agentskills.io) 的工具，把整個 repo 放進該工具的 skills 資料夾便可。
 
@@ -54,12 +54,12 @@ git clone https://github.com/kenhuiskh/humanizer-yue-hant-hk.git "$SKILLS_DIR/hk
 直接說出要求：
 
 ```text
-用 hk-written-chinese 潤飾以下文字：……
+用 humanizer-zh-hk 潤飾以下文字：……
 審查 zh-HK.json 的用字，先不要修改。
 把這段粵語口語轉成香港書面語：……
 ```
 
-在 Claude Code 也可以輸入 `/hk-written-chinese`，在 Codex 則輸入 `$hk-written-chinese`。
+在 Claude Code 也可以輸入 `/humanizer-zh-hk`，在 Codex 則輸入 `$humanizer-zh-hk`。
 
 ## 檔案
 

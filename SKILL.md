@@ -1,5 +1,5 @@
 ---
-name: hk-written-chinese
+name: humanizer-zh-hk
 description: 將中文改成自然的香港書面語（港式書面語、港中），或以香港書面語撰寫新內容，並保留原意。適用於介面文字、說明文、教材、書面故事及 AI prompt。當用戶要求潤飾香港中文、去除 AI 味或翻譯腔、把內地或台灣用詞改成香港用詞、寫 zh-HK 文案，或說 "humanize Hong Kong Chinese"、"written Chinese for Hong Kong" 時使用。不處理粵語口語（嘅、咗、喺），除非用戶明確要求轉成書面語。
 ---
 

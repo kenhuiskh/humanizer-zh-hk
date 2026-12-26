@@ -1,6 +1,6 @@
 # AGENTS.md
 
-This repo is a single agent skill, `hk-written-chinese`, that rewrites Chinese into natural Hong Kong written Chinese. It is Markdown only: no build, no tests, no dependencies.
+This repo is a single agent skill, `humanizer-zh-hk`, that rewrites Chinese into natural Hong Kong written Chinese. It is Markdown only: no build, no tests, no dependencies.
 
 ## Files
 
@@ -11,7 +11,7 @@ This repo is a single agent skill, `hk-written-chinese`, that rewrites Chinese i
 
 ## Rules
 
-- Keep `SKILL.md` at the repo root and `name: hk-written-chinese` unchanged. Install commands and paths depend on both.
+- Keep `SKILL.md` at the repo root and `name: humanizer-zh-hk` unchanged. Install commands and paths depend on both.
 - Write `SKILL.md`, `references/` and `README.md` in Hong Kong written Chinese, following the skill's own rules. Before finishing, check your text against the checklist in `SKILL.md`.
 - The skill's core stance is to preserve meaning and change as little as possible. New rules must not encourage rewriting text that is already natural.
 - Give each new rule a before/after example, and state when it does not apply.
