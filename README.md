@@ -12,6 +12,8 @@ An agent skill that rewrites Chinese into natural Hong Kong written Chinese (zh-
 
 適用於介面文字、說明文、教材、故事和 AI prompt。預設不處理粵語口語（嘅、咗、喺）；如要把口語轉成書面語，請在指示中說明。
 
+想寫自然的廣東話口語，請用另一個 skill：[港呢啲 gongnidi](https://github.com/kenhuiskh/gongnidi)。
+
 ## 安裝
 
 ### 用 `skills` 安裝（需要 Node.js）
